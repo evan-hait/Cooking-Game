@@ -1,0 +1,10 @@
+{
+  "name": "cs316-final-project",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "ws": "^8.23.2"
+  }
+}

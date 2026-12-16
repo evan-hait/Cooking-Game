@@ -1,0 +1,31 @@
+* {
+    font-size: 16pt;
+    font-family: "Comic Sans MS", "Comic Sans", cursive;
+}
+
+body {
+    background-color: maroon;
+    color: white;
+}
+
+button {
+    margin: 3px;
+}
+
+button:hover,
+input:hover {
+    background-color: yellow;
+    color: black;
+    outline: 3px solid yellow;
+}
+
+button:active,
+input:active {
+    background-color: orange;
+    color: black;
+    outline: 3px solid orange;
+}
+
+button.wrong {
+    background-color: red;
+}
