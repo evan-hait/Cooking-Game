@@ -25,7 +25,3 @@ input:active {
     color: black;
     outline: 3px solid orange;
 }
-
-button.wrong {
-    background-color: red;
-}
